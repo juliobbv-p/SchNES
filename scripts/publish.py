@@ -35,6 +35,8 @@ def release_readme(source):
     start = source.index("## Other build options\n")
     end = source.index("## Implementation details\n", start)
     source = source[:start] + source[end:]
+    source = re.sub(r"^## Videos[ \t]*\n.*?(?=^#{1,2}[ \t]|\Z)", "", source,
+                    count=1, flags=re.MULTILINE | re.DOTALL)
     return source.replace("./build/SchNES --headless", "./SchNES.app/Contents/MacOS/SchNES --headless")
 
 

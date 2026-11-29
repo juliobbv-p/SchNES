@@ -64,6 +64,31 @@ Double-click `SchNES` (or `SchNES.app` on macOS) and drag a ROM onto the window.
 | `-f` | Shows the full 256×240 view |
 | `-r` | Disables runahead |
 
+## Videos
+
+### Uncapped speed comparison
+
+Here's a video showing the three SchNES cores playing the [Super Mario Bros. 3 "warpless" TAS](https://tasvideos.org/3028M).
+46 minutes played in as quick as 1.4 seconds on the Ultrafast core!
+
+https://github.com/user-attachments/assets/34f616c6-a2d7-4364-87c5-90e921c3a73e
+
+### 5-game showcase
+
+In this video, SchNES plays 5 popular platformer games (Super Mario Bros. 3,
+Mega Man III, Castlevania III, Kirby's Adventure and Super Mario Bros.) using the
+Regular core.
+
+https://github.com/user-attachments/assets/509dd037-b895-4ca6-9c38-6cfd65339519
+
+### Comparison against QuickNES
+
+This video compares SchNES against QuickNES on two hard-to-emulate games. SchNES
+renders both games without graphical glitches, while still being 4 to 5× faster
+than QuickNES.
+
+https://github.com/user-attachments/assets/4f09d259-b742-4991-8b5e-d55565b913f4
+
 ## CPU raster debugger
 
 Press **7** to overlay CPU activity on the game and see when it happens across
